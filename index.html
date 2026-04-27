@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Taitrts (TS)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Taitrts — TypeScript Demo</h1>
+    <div class="board-wrap">
+      <canvas id="game" width="300" height="600"></canvas>
+      <div class="hud">
+        <div>Score: <span id="score">0</span></div>
+        <button id="start">Start</button>
+        <div class="note">Use arrow keys to move. Up to rotate.</div>
+      </div>
+    </div>
+  </div>
+  <script src="dist/game.js"></script>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Taitrts TS — Tetris Clone (TypeScript)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Taitrts (TS)</h1>
+    <div class="board-wrap">
+      <canvas id="game" width="300" height="600" aria-label="Tetris game"></canvas>
+      <aside class="hud">
+        <div>Score: <span id="score">0</span></div>
+        <div>Level: <span id="level">1</span></div>
+        <div>Lines: <span id="lines">0</span></div>
+        <button id="start">Start</button>
+      </aside>
+    </div>
+    <p class="note">TypeScript build — compile `src/game.ts` to `dist/game.js`.</p>
+  </main>
+  <script src="dist/game.js"></script>
+</body>
+</html>

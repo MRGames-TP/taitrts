@@ -1,0 +1,10 @@
+{
+  "name": "taitrts_ts",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^4.9.5"
+  }
+}
